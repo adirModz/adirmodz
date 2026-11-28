@@ -1,6 +1,6 @@
 <div align="center">
 
-# adirModz
+<img src="./assets/banner.svg" width="100%" alt="adirModz — FiveM, Bots y Backend" />
 
 **Scripts para FiveM, bots para Discord y unas cuantas horas en la terminal.**
 
