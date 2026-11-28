@@ -2,65 +2,69 @@
 
 <img src="./assets/banner.svg" width="100%" alt="adirModz — FiveM, Bots y Backend" />
 
-**Scripts para FiveM, bots para Discord y unas cuantas horas en la terminal.**
+**Recursos para FiveM. Bots para Discord. Linux de fondo.**
 
-<a href="https://github.com/adirModz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1400&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Lua+%2F+FiveM+%2F+NUI;Python+%2F+Discord+bots;Linux%2C+SQL+y+cosas+por+arreglar" alt="Lua, FiveM, NUI, Python, bots de Discord, Linux y SQL" />
-</a>
+<a href="https://discord.com/users/1188594053760163850"><img src="https://img.shields.io/badge/Hablemos_en_Discord-adirmodz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Hablar con adirmodz en Discord" /></a>
 
-[![Discord](https://img.shields.io/badge/Discord-adirmodz-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1188594053760163850)
-[![GitHub](https://img.shields.io/badge/GitHub-adirModz-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/adirModz?tab=repositories)
+[Sobre mí](#buenas-soy-adir) · [Lo que hago](#entre-manos) · [Herramientas](#herramientas)
 
 </div>
 
 ---
 
-### Buenas, soy Adir 👋
+### Buenas, soy Adir
 
-Me muevo sobre todo entre **FiveM, Lua y bases de datos**. Hago recursos, interfaces NUI y bots de Discord para conectar las piezas de un servidor y quitar tareas repetitivas de en medio.
+Trabajo con **Lua, FiveM y SQL**. Hago recursos para servidores, interfaces NUI y bots de Discord que conectan unas cosas con otras.
 
-También me interesa la seguridad web y la administración de Linux. Me gusta entender qué pasa por debajo: desde una consulta que tarda demasiado hasta un script que consume más de la cuenta.
+Me gusta meter mano tanto a lo que se ve como a lo que hay detrás: una interfaz cómoda, una consulta que tarda menos o una tarea que ya no hace falta repetir a mano. También me interesan la seguridad web y los servidores Linux.
 
-### Lo que hago
+### Entre manos
 
-- **FiveM:** recursos en Lua para QBCore, ESX y standalone; interfaces con HTML, CSS y JavaScript; persistencia con oxmysql.
-- **Discord:** bots, logs, whitelist e integraciones con servidores y bases de datos.
-- **Backend y SQL:** scripts en Python y Node.js, APIs y consultas en MySQL, MariaDB y SQLite.
-- **Linux y seguridad:** despliegues, configuración de servidores y pruebas en entornos autorizados.
-
-### Mi caja de herramientas
-
-| Para… | Suelo usar |
+| 🎮 FiveM | 🤖 Discord |
 | :--- | :--- |
-| Recursos e interfaces | Lua · FiveM / CitizenFX · QBCore · ESX · HTML · CSS · JavaScript |
-| Bots y automatizaciones | Python · discord.py · discord.js · Node.js · Bash |
-| Guardar y mover datos | MySQL · MariaDB · SQLite · oxmysql · REST · WebSockets |
-| Montar y mantener | Linux · Git · Docker · Nginx · PM2 |
-| Revisar seguridad | Burp Suite · Nmap · Wireshark · OWASP Top 10 |
+| Recursos en Lua para **QBCore, ESX y standalone**. Interfaces NUI con HTML, CSS y JavaScript, y datos con oxmysql. | Bots con **Python y Node.js**. Logs, whitelist y conexiones entre Discord, el servidor y la base de datos. |
 
-### Cómo me gusta trabajar
+| 🗄️ Backend y datos | 🐧 Linux y seguridad |
+| :--- | :--- |
+| Scripts, APIs e integraciones. **MySQL, MariaDB y SQLite**, con atención a las consultas y a cómo se organizan los datos. | Despliegues y administración de servidores. Pruebas de seguridad web y revisión de configuraciones. |
 
-Que un recurso funcione es el principio. Después toca mirar el consumo, revisar las consultas y dejar el código lo bastante claro como para volver a él sin perder una tarde.
+<a id="herramientas"></a>
 
-Prefiero automatizar lo que se repite y hacer las interfaces fáciles de usar. Y si algo falla, entender el motivo antes de taparlo con otro parche.
+<details>
+<summary><strong>Herramientas que uso</strong> · abrir la caja</summary>
 
-```text
-adir@linux:~$ cat priorities.txt
+<br />
 
-  Lua y NUI       → recursos para FiveM
-  Python y JS     → bots e integraciones
-  SQL             → datos bien organizados
-  Linux           → donde se junta todo
-```
+| Área | Herramientas |
+| :--- | :--- |
+| Lenguajes | Lua · Python · JavaScript · Bash · SQL |
+| Interfaces | HTML · CSS · NUI |
+| FiveM | CitizenFX · QBCore · ESX · oxmysql |
+| Bots y APIs | discord.py · discord.js · Node.js · REST · WebSockets |
+| Datos | MySQL · MariaDB · SQLite |
+| Servidores | Linux · Docker · Nginx · PM2 |
+| Seguridad | Burp Suite · Nmap · Wireshark · OWASP Top 10 |
+| Día a día | Git · VS Code · terminal |
+
+</details>
+
+### Lo que miro antes de darlo por terminado
+
+- Que el recurso no esté consumiendo por hacer trabajo innecesario.
+- Que las consultas y los datos tengan sentido.
+- Que la interfaz se entienda sin tener que explicarla.
+- Que pueda volver al código después y seguir sabiendo qué hace.
 
 ---
 
 <div align="center">
 
-**¿Quieres hablar de un proyecto?**
+<code>adir@linux:~$ ./siguiente-proyecto</code>
 
-Me puedes encontrar en [Discord como **adirmodz**](https://discord.com/users/1188594053760163850).
+<br /><br />
 
-<sub>Entre scripts, consultas y alguna que otra pestaña de documentación.</sub>
+¿Tienes algo en mente? Escríbeme por [**Discord · adirmodz**](https://discord.com/users/1188594053760163850).
+
+<sub>Lua, café y otra pestaña de documentación.</sub>
 
 </div>
