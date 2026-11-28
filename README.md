@@ -20,13 +20,22 @@ Me gusta meter mano tanto a lo que se ve como a lo que hay detrás: una interfaz
 
 ### Entre manos
 
-| 🎮 FiveM | 🤖 Discord |
+<img src="./assets/expertise.svg" width="100%" alt="FiveM, Discord, Backend y Linux: iconos de las cuatro áreas" />
+
+
+| FiveM | Discord |
 | :--- | :--- |
 | Recursos en Lua para **QBCore, ESX y standalone**. Interfaces NUI con HTML, CSS y JavaScript, y datos con oxmysql. | Bots con **Python y Node.js**. Logs, whitelist y conexiones entre Discord, el servidor y la base de datos. |
 
-| 🗄️ Backend y datos | 🐧 Linux y seguridad |
+| Backend y datos | Linux y seguridad |
 | :--- | :--- |
 | Scripts, APIs e integraciones. **MySQL, MariaDB y SQLite**, con atención a las consultas y a cómo se organizan los datos. | Despliegues y administración de servidores. Pruebas de seguridad web y revisión de configuraciones. |
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=lua,python,js,nodejs,mysql,linux,docker,git&amp;theme=dark&amp;perline=8" width="420" alt="Lua, Python, JavaScript, Node.js, MySQL, Linux, Docker y Git" />
+
+</div>
 
 <a id="herramientas"></a>
 
